@@ -8,7 +8,11 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Infrastructure.Data.Migrations
 {
     [DbContext(typeof(ElixirHandShopContext))]
+<<<<<<< HEAD:Infrastructure/Data/Migrations/20210917163618_InitialCreate.Designer.cs
     [Migration("20210917163618_InitialCreate")]
+=======
+    [Migration("20210917120444_InitialCreate")]
+>>>>>>> 346ef7eeccc65ff0c4c1a8867e7d870c43fadce8:Infrastructure/Data/Migrations/20210917120444_InitialCreate.Designer.cs
     partial class InitialCreate
     {
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
